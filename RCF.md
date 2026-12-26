@@ -1,0 +1,17 @@
+# RCF · Site institucional do AppmiteUI
+
+Este RCF especializado está subordinado ao [RCF global da organização Appmite](https://github.com/Appmite/RCF-transversal/blob/dev/RCF.md). Sua leitura, consulta e observância são obrigatórias em toda revisão. Em conflito prevalece o global. A revisão de impacto e as adaptações nos demais repositórios atingidos são condição de conclusão. Esta especificação define o destino e os critérios de aceite. O suporte comprovado depende das evidências indicadas.
+
+## S1. Escopo
+
+O site apresenta a organização, a proposta de cada produto, exemplos de uso independente e conjunto e os caminhos oficiais de documentação e aquisição. Recebe a comunicação institucional prevista em [Appmite #4](https://github.com/Appmite/Appmite/issues/4). A demonstração testável continua na biblioteca, o manual versionado em docs_site e os binários em cdn.
+
+## S2. Contrato de publicação
+
+O alvo é GitHub Pages no domínio planejado AppmiteUI.jcem.pro. Submeter o domínio a confirmação de DNS e titularidade antes do corte. Preservar rotas anteriores e testar URL raiz, acessos diretos, base path, refresh, redirecionamentos, links e recursos sem dependência de ambiente de desenvolvimento. A raiz publicada só recebe a saída estática validada.
+
+Cada produto deve indicar titular, propósito, limites, requisitos, disponibilidade real, uso isolado, integração opcional, demonstração e versão do manual correspondente. Exibir pacote ou download somente com destino existente e compatível. Distinguir proposta, prévia e release homologada. O conteúdo essencial e os links permanecem acessíveis sem JS.
+
+## S3. Aceite
+
+Para cada cartão de produto, percorrer por teclado e toque o caminho até o manual e o recurso correto. Testar endereço indisponível, rede lenta, ausência de opcionais, temas e reflow segundo G5. Bloquear link falso, chamada de instalação sem artefato, anúncio sem prova ou regressão em rota antiga. Em falha manter a publicação anterior. A atualização do site não cria release de biblioteca.
