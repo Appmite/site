@@ -15,3 +15,7 @@ Cada produto deve indicar titular, propósito, limites, requisitos, disponibilid
 ## S3. Aceite
 
 Para cada cartão de produto, percorrer por teclado e toque o caminho até o manual e o recurso correto. Testar endereço indisponível, rede lenta, ausência de opcionais, temas e reflow segundo G5. Bloquear link falso, chamada de instalação sem artefato, anúncio sem prova ou regressão em rota antiga. Em falha manter a publicação anterior. A atualização do site não cria release de biblioteca.
+
+## S4. Comunicação por estado de produto
+
+O estado anunciado decorre da evidência disponível no titular. Verificar a navegação de cada ficha na ausência de dependências opcionais. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](CATALOGO.md).
