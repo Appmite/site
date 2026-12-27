@@ -37,3 +37,11 @@ Informar separadamente total planejado no [catálogo](https://github.com/Appmite
 Apresentar apenas os dois padrões internos, cada qual com modo claro e escuro. Explicar os níveis simples, avançado e pleno como limites de edição do [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md). Um componente essencial pode participar de uma composição plena. Uma paleta simples pode cobrir um componente avançado. Não anunciar suporte antes das provas de cada versão.
 
 Encaminhar ao [percurso de autoria](https://github.com/Appmite/docs_site/blob/dev/AUTORIA-TEMAS.md). Qualquer outro tema é fornecido em arquivo externo separado. Não criar galeria instalável, incluir folhas de terceiros em demonstrações ou apresentar o projeto como hospedagem desses arquivos.
+
+### S4.5 Cobertura, disponibilidade e retirada
+
+Separar no [ciclo de publicação](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) o catálogo planejado, a revisão de desenho aprovada, as operações comprovadas e a versão disponível no canal. Se divulgar cobertura, indicar versão, data, ambiente, formato, numerador e denominador fixado. No catálogo atual contar 180 IDs de produto. Em seleção menor, indicar também o conjunto solicitado. Não reduzir o denominador do catálogo para ocultar perdas.
+
+Para cada recorte manter contagens distintas de total, parcial, incompatível e ainda sem conclusão. As três primeiras são classes G3. A última é apenas ausência de verificação suficiente. Não incluir parciais no total integral nem tratar ausência de evidência como zero funcionalidades do produto. Comparação com concorrente exige mesma tarefa, versão, formato, contexto e limites publicados.
+
+Se a combinação anunciada perder validade ou o canal recuar, suspender imediatamente a alegação e a ação de instalação afetadas. Manter acesso ao manual de origem e ao estado verificável. Restaurar a oferta somente após reconferir a versão realmente recebida. Uma atualização editorial não aprova nem publica o produto.
