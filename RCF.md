@@ -19,3 +19,7 @@ Para cada cartão de produto, percorrer por teclado e toque o caminho até o man
 ## S4. Comunicação por estado de produto
 
 O estado anunciado decorre da evidência disponível no titular. Verificar a navegação de cada ficha na ausência de dependências opcionais. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](CATALOGO.md).
+
+### S4.1 Estado de disponibilidade
+
+Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) às fichas e aos caminhos de retorno. A [matriz de endereços](PUBLICACAO.md) separa domínio planejado, configuração observada e destino utilizável. Um anúncio precisa de prova do último estado.

@@ -17,3 +17,5 @@ JeanCarloEM
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)
+
+Consulte o [catálogo](CATALOGO.md) e a [matriz de publicação](PUBLICACAO.md) antes de usar qualquer domínio como destino do produto.
