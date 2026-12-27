@@ -23,3 +23,7 @@ O estado anunciado decorre da evidência disponível no titular. Verificar a nav
 ### S4.1 Estado de disponibilidade
 
 Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) às fichas e aos caminhos de retorno. A [matriz de endereços](PUBLICACAO.md) separa domínio planejado, configuração observada e destino utilizável. Um anúncio precisa de prova do último estado.
+
+### S4.2 Percurso de descoberta
+
+Cada ficha precisa responder primeiro o que se pode fazer hoje, em qual versão e com quais requisitos. Oferecer acesso direto ao exemplo compatível no manual. Com apenas esboço, usar ação de conhecer o protótipo e informar o que é simulado antes da saída. Se o canal falhar, preservar a ficha e a referência da versão, com alternativa verificável. Não redirecionar silenciosamente para outra versão nem expor diagnóstico técnico. Provar o percurso sem autenticação, sem script, por teclado e com tema do sistema.
