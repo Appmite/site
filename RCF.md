@@ -27,3 +27,7 @@ Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/
 ### S4.2 Percurso de descoberta
 
 Cada ficha precisa responder primeiro o que se pode fazer hoje, em qual versão e com quais requisitos. Oferecer acesso direto ao exemplo compatível no manual. Com apenas esboço, usar ação de conhecer o protótipo e informar o que é simulado antes da saída. Se o canal falhar, preservar a ficha e a referência da versão, com alternativa verificável. Não redirecionar silenciosamente para outra versão nem expor diagnóstico técnico. Provar o percurso sem autenticação, sem script, por teclado e com tema do sistema.
+
+### S4.3 Comunicação da cobertura
+
+Informar separadamente total planejado no [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md) e total efetivamente publicado na versão e no formato indicados. Os termos essencial, básico e avançado descrevem uso. Não implicam licença, plano comercial ou instalação cumulativa. Contabilizar cada ID uma vez e encaminhar aliases para a documentação do titular.
