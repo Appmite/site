@@ -31,3 +31,9 @@ Cada ficha precisa responder primeiro o que se pode fazer hoje, em qual versão 
 ### S4.3 Comunicação da cobertura
 
 Informar separadamente total planejado no [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md) e total efetivamente publicado na versão e no formato indicados. Os termos essencial, básico e avançado descrevem uso. Não implicam licença, plano comercial ou instalação cumulativa. Contabilizar cada ID uma vez e encaminhar aliases para a documentação do titular.
+
+### S4.4 Personalização sem confusão de oferta
+
+Apresentar apenas os dois padrões internos, cada qual com modo claro e escuro. Explicar os níveis simples, avançado e pleno como limites de edição do [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md). Um componente essencial pode participar de uma composição plena. Uma paleta simples pode cobrir um componente avançado. Não anunciar suporte antes das provas de cada versão.
+
+Encaminhar ao [percurso de autoria](https://github.com/Appmite/docs_site/blob/dev/AUTORIA-TEMAS.md). Qualquer outro tema é fornecido em arquivo externo separado. Não criar galeria instalável, incluir folhas de terceiros em demonstrações ou apresentar o projeto como hospedagem desses arquivos.
