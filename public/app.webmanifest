@@ -8,12 +8,12 @@
   "background_color": "#10152B",
   "icons": [
     {
-      "src": "nexo/1.0.0/app-192.png",
+      "src": "elitro/2.0.0/app-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "nexo/1.0.0/app-512.png",
+      "src": "elitro/2.0.0/app-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

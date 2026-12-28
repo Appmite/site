@@ -63,3 +63,7 @@ nav{width:100%;max-width:300px}
 .tile img{width:122px}
 }
 @media(max-width:400px){label{font-size:.85rem;padding:11px 6px}.area i{height:4px}.area{padding:6%}h1{font-size:12vw}}
+details{border-top:1px solid var(--line);margin-top:28px;padding-top:16px}
+summary{cursor:pointer;color:var(--muted);font-weight:600}
+.arquivo{display:flex;gap:20px;align-items:center;margin-top:18px;font-size:1rem}
+.arquivo picture{flex:none}

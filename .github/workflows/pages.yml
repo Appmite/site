@@ -25,13 +25,13 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           repository: Appmite/cdn
-          ref: 596bc9b9eafe68a871982ccad3f68aba2b441121
+          ref: 1fbdaa46e364067c4ea3a98fb35897d39dbf1b2e
           path: cdn
           persist-credentials: false
       - uses: actions/checkout@v7.0.1
         with:
           repository: Appmite/docs_site
-          ref: 2fa08cea28b64d3c1923510cb03b89730a7cf536
+          ref: 57902fa6e98b6d8a0d3986208c22115b381938f6
           path: docs_site
           persist-credentials: false
       - run: python3 site/tools/publicar.py
