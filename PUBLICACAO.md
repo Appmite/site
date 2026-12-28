@@ -29,3 +29,5 @@ Da [ficha de produto](CATALOGO.md), seguir a [referência por componente](https:
 ## Implantação institucional de 28/12/2026
 
 O inventário inicial acima é histórico. A consulta ao GitHub Pages confirmou appmite.jcem.pro com HTTPS obrigatório, certificado aprovado e raiz em 404 antes do primeiro deploy. O fluxo pages.yml publica a saída estática desse domínio com cópias verificadas de Nexo 1.0.0. Não há mudança de DNS ou anúncio de disponibilidade da biblioteca. Os arquivos do kit são servidos na mesma origem do site. A promoção dos demais domínios permanece separada.
+
+A [primeira publicação](https://github.com/Appmite/site/actions/runs/52314891800) entregou a página por HTTPS com status 200. O PDF, os ícones, o CSS, o mapa do site, os metadados sociais e as imagens apontadas foram conferidos na origem. O ZIP foi aberto após o download e todos os 212 hashes corresponderam ao manifesto. Uma imagem inexistente retornou 404.

@@ -18,25 +18,25 @@ jobs:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           path: site
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           repository: Appmite/cdn
           ref: 596bc9b9eafe68a871982ccad3f68aba2b441121
           path: cdn
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           repository: Appmite/docs_site
           ref: 2fa08cea28b64d3c1923510cb03b89730a7cf536
           path: docs_site
           persist-credentials: false
       - run: python3 site/tools/publicar.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site/build/pages
       - id: pages
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
