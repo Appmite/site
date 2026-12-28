@@ -25,3 +25,7 @@ Configuração, capacidade de publicar e conteúdo disponível são provas disti
 ## Percurso sem publicação
 
 Da [ficha de produto](CATALOGO.md), seguir a [referência por componente](https://github.com/Appmite/docs_site/blob/dev/ROTEIROS.md), o [protótipo do layout](https://github.com/Appmite/Appmite/blob/dev/docs/prototipos/estudio/README.md) e os [critérios de distribuição](https://github.com/Appmite/cdn/blob/dev/PROMOCAO.md). Os vínculos dão acesso ao material de revisão e não são URLs de instalação.
+
+## Implantação institucional de 28/12/2026
+
+O inventário inicial acima é histórico. A consulta ao GitHub Pages confirmou appmite.jcem.pro com HTTPS obrigatório, certificado aprovado e raiz em 404 antes do primeiro deploy. O fluxo pages.yml publica a saída estática desse domínio com cópias verificadas de Nexo 1.0.0. Não há mudança de DNS ou anúncio de disponibilidade da biblioteca. Os arquivos do kit são servidos na mesma origem do site. A promoção dos demais domínios permanece separada.
